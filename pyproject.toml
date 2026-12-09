@@ -13,6 +13,24 @@ classifiers = [
 ]
 license = "GPL-3.0-only"
 license-files = ["LICEN[CS]E*"]
+dependencies = [
+  "biopython",
+  "ete3",
+  "requests>=2.31",
+  "numpy",
+  "pandas",
+  "reportlab",
+]
+
+[project.optional-dependencies]
+archive = [
+  "fair-esm",
+  "matplotlib",
+  "scikit-learn",
+  "seaborn",
+  "torch",
+  "tqdm",
+]
 
 [project.urls]
 Homepage = "https://github.com/dan-432/DarwinsRNAHunt"
