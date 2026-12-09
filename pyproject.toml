@@ -23,5 +23,5 @@ Issues = "https://github.com/dan-432/DarwinsRNAHunt/issues"
 # Retrieved 2026-12-09, License - CC BY-SA 4.0
 
 [tool.setuptools]
-package-dir = {"" = "workflow/src/DarwinsRNAHunt"}
+package-dir = {"" = "workflow/src"}
 
