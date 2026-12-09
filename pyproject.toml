@@ -1,0 +1,19 @@
+[project]
+name = "DarwinsRNAHunt"
+version = "0.0.1"
+authors = [
+  { name="Daniel Dachs", email="dacda91p@otago.ac.nz" },
+]
+description = "Genome and protein sequence analysis tools for bioinformatics."
+readme = "README.md"
+requires-python = ">=3.9"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+]
+license = "GNU General Public License v3 (GPLv3)"
+license-files = ["LICEN[CS]E*"]
+
+[project.urls]
+Homepage = "https://github.com/dan-432/DarwinsRNAHunt"
+Issues = "https://github.com/dan-432/DarwinsRNAHunt/issues"
