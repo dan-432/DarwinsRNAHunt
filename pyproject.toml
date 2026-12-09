@@ -17,3 +17,11 @@ license-files = ["LICEN[CS]E*"]
 [project.urls]
 Homepage = "https://github.com/dan-432/DarwinsRNAHunt"
 Issues = "https://github.com/dan-432/DarwinsRNAHunt/issues"
+
+# Source - https://stackoverflow.com/a/72547402
+# Posted by Warm_Duscher, modified by community. See post 'Timeline' for change history
+# Retrieved 2026-12-09, License - CC BY-SA 4.0
+
+[tool.setuptools]
+package-dir = {"" = "workflow/src/DarwinsRNAHunt"}
+
